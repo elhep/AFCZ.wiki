@@ -17,8 +17,10 @@ Features:
 - GTR routed to PORT2/3, internal SATA connector and USB3.0
 - flexible power supply based on programmable Exar converters.
 - compatible with Sayma RTM 8 channel 1GS/s ADC & 2GS/s DAC converter card
+- extended MMC with web service
+- embedded JTAG debugger, MMC update channel and dual console over single USB
+- JTAG switch with AMC, USB, RTM and FMC support
 
-
-
-
+![AFCZ top](https://github.com/gkasprow/AFCZ/blob/master/PCB_AFCZ/Output/AFCZ_top.png)
+![AFCZ bottom](https://github.com/gkasprow/AFCZ/blob/master/PCB_AFCZ/Output/AFCZ_bot.png)
 
