@@ -20,7 +20,8 @@ Features:
 - extended MMC with web service
 - embedded JTAG debugger, MMC update channel and dual console over single USB
 - JTAG switch with AMC, USB, RTM and FMC support
-
+![AFCZ top](https://github.com/gkasprow/AFCZ/blob/master/PCB_AFCZ/Output/2018-08-10 12.32.28-3.jpg)
+![AFCZ bottom](https://github.com/gkasprow/AFCZ/blob/master/PCB_AFCZ/Output/2018-08-10 12.32.39-1.jpg)
 ![AFCZ top](https://github.com/gkasprow/AFCZ/blob/master/PCB_AFCZ/Output/AFCZ_top.png)
 ![AFCZ bottom](https://github.com/gkasprow/AFCZ/blob/master/PCB_AFCZ/Output/AFCZ_bot.png)
-
+ 	
